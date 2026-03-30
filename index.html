@@ -451,20 +451,8 @@
             color: #4F8EF7;
         }
 
-        /* Contact Card */
-        .contact-card {
-            text-align: center;
-        }
-
-        .contact-card h2 {
-            justify-content: center;
-        }
-
-        .contact-card p {
-            text-align: center;
-        }
-
-        .contact-card .email-btn {
+        /* Email Button (global) */
+        .email-btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -480,9 +468,22 @@
             transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
 
-        .contact-card .email-btn:hover {
+        .email-btn:hover {
             transform: scale(1.05);
             box-shadow: 0 10px 30px rgba(255, 159, 10, 0.35);
+        }
+
+        /* Contact Card */
+        .contact-card {
+            text-align: center;
+        }
+
+        .contact-card h2 {
+            justify-content: center;
+        }
+
+        .contact-card p {
+            text-align: center;
         }
 
         /* Footer */
@@ -722,7 +723,7 @@
                     <strong>Aucune donnée du coffre (mots de passe, TOTP, notes) n'est jamais transmise à nos serveurs.</strong> Elle existe uniquement sur votre appareil et disparaît avec la désinstallation.
                 </div>
                 <p style="margin-top: 14px;">Après suppression des données Firebase, aucun enregistrement n'est conservé. Les compteurs mensuels sont remis à zéro automatiquement chaque mois.</p>
-                <a href="mailto:horairetravailpro@gmail.com?subject=Suppression%20de%20donn%C3%A9es%20%E2%80%94%20Password%20Fortis%20Pro" class="email-btn" style="margin-top: 16px; display: inline-flex;">
+                <a href="mailto:horairetravailpro@gmail.com?subject=Suppression%20de%20donn%C3%A9es%20%E2%80%94%20Password%20Fortis%20Pro" class="email-btn">
                     ✉ Demander la suppression
                 </a>
             </div>
@@ -916,7 +917,7 @@
                     <strong>No vault data (passwords, TOTP, notes) is ever transmitted to our servers.</strong> It exists only on your device and disappears when you uninstall the app.
                 </div>
                 <p style="margin-top: 14px;">After Firebase data deletion, no record is retained. Monthly counters are automatically reset each month.</p>
-                <a href="mailto:horairetravailpro@gmail.com?subject=Data%20Deletion%20%E2%80%94%20Password%20Fortis%20Pro" class="email-btn" style="margin-top: 16px; display: inline-flex;">
+                <a href="mailto:horairetravailpro@gmail.com?subject=Data%20Deletion%20%E2%80%94%20Password%20Fortis%20Pro" class="email-btn">
                     ✉ Request Deletion
                 </a>
             </div>
@@ -1110,7 +1111,7 @@
                     <strong>Ningún dato de la caja fuerte (contraseñas, TOTP, notas) se transmite nunca a nuestros servidores.</strong> Solo existe en su dispositivo y desaparece al desinstalar la app.
                 </div>
                 <p style="margin-top: 14px;">Tras la eliminación de los datos de Firebase, no se conserva ningún registro. Los contadores mensuales se reinician automáticamente cada mes.</p>
-                <a href="mailto:horairetravailpro@gmail.com?subject=Eliminaci%C3%B3n%20de%20datos%20%E2%80%94%20Password%20Fortis%20Pro" class="email-btn" style="margin-top: 16px; display: inline-flex;">
+                <a href="mailto:horairetravailpro@gmail.com?subject=Eliminaci%C3%B3n%20de%20datos%20%E2%80%94%20Password%20Fortis%20Pro" class="email-btn">
                     ✉ Solicitar eliminación
                 </a>
             </div>
